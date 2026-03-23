@@ -1,0 +1,29 @@
+# Large data files
+*.csv
+*.json
+*.jsonl
+
+# Keep filtered working data
+!datos/edge_filtrado.csv
+!datos/label_filtrado_final.csv
+!datos/users_filtrados_por_edge.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
